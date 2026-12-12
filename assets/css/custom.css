@@ -25,7 +25,14 @@ a[href^="tel:"] {
 /* On phones, don't pull the booking line up so far */
 @media (max-width: 700px) {
   .booking {
-    margin-top: 0;
+    margin-top: -1rem;
     margin-bottom: 1rem;
+  }
+}
+
+/* Phone: pull the booking line up a bit closer to the title */
+@media (max-width: 700px) {
+  .booking {
+    margin-top: -1.25rem;
   }
 }
