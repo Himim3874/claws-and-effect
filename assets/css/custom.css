@@ -1,0 +1,5 @@
+/* Hot pink booking line */
+strong,
+a[href^="tel:"] {
+  color: #ff1493;
+}
