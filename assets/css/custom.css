@@ -15,3 +15,9 @@ a[href^="tel:"] {
 *:has(> a[href^="tel:"]) {
   color: #ff1493 !important;
 }
+
+/* Tighten the gap between the title and the booking line */
+.booking {
+  margin-top: -2rem;
+  margin-bottom: 1.5rem;
+}
