@@ -18,6 +18,6 @@ a[href^="tel:"] {
 
 /* Tighten the gap between the title and the booking line */
 .booking {
-  margin-top: -2rem;
+  margin-top: -4rem;
   margin-bottom: 1.5rem;
 }
