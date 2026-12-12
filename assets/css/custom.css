@@ -21,3 +21,11 @@ a[href^="tel:"] {
   margin-top: -4rem;
   margin-bottom: 1.5rem;
 }
+
+/* On phones, don't pull the booking line up so far */
+@media (max-width: 700px) {
+  .booking {
+    margin-top: 0;
+    margin-bottom: 1rem;
+  }
+}
