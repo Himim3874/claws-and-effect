@@ -10,3 +10,8 @@ a[href^="tel:"] {
   font-size: 1.2rem;
   margin: 1rem 0;
 }
+
+/* Make the entire booking line hot pink everywhere */
+*:has(> a[href^="tel:"]) {
+  color: #ff1493 !important;
+}
