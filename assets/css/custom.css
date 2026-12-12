@@ -1,5 +1,12 @@
-/* Hot pink booking line */
+.booking,
+.booking *,
 strong,
 a[href^="tel:"] {
-  color: #ff1493;
+  color: #ff1493 !important;
+}
+
+.booking {
+  text-align: center;
+  font-size: 1.2rem;
+  margin: 1rem 0;
 }
